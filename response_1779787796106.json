@@ -1,0 +1,2578 @@
+[
+  {
+    "unid": "2D4410D54A4DE047C1258D48003AC4F1",
+    "id": "251120-36749-ML-99998:36749",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ON Seeham",
+    "subject": "ON SBG OÖ. Gem. Seeham",
+    "kostenstelle": "608/5193.00",
+    "mandant": "GBSW",
+    "mandantLabel": "GB",
+    "auftragsnummer": "GBSW00015",
+    "auftragssumme": 121000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2027-05-03T00:00:00",
+    "bauende": "2027-06-30T00:00:00",
+    "bauleiter": "Dieter Schiefer (DSC)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "PR-Infrastruktur GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald Erich",
+          "lastName": "Karlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.karlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PFSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sandra",
+          "lastName": "Pfeifenberger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sandra.pfeifenberger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "RTRR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Robert",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "robert.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "C31ABD9637E20CEFC1258D48003A99F4",
+    "id": "251120-36052-ML-99998:36052",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ON Oberndorf b. Salzburg",
+    "subject": "ON SBG OÖ. Gem. Oberndorf b. Salzburg",
+    "kostenstelle": "608/5192.00",
+    "mandant": "GBSW",
+    "mandantLabel": "GB",
+    "auftragsnummer": "GBSW00014",
+    "auftragssumme": 533500,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2027-05-03T00:00:00",
+    "bauende": "2027-07-31T00:00:00",
+    "bauleiter": "Dieter Schiefer (DSC)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "PR-Infrastruktur GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald Erich",
+          "lastName": "Karlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.karlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PFSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sandra",
+          "lastName": "Pfeifenberger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sandra.pfeifenberger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "RTRR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Robert",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "robert.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "58A87A11548326B3C1258D48003A4747",
+    "id": "251120-35788-ML-99998:35788",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ON Berndorf b. Salzburg",
+    "subject": "ON SBG OÖ. Gem. Berndorf b. Salzburg",
+    "kostenstelle": "608/5190.00",
+    "mandant": "GBSW",
+    "mandantLabel": "GB",
+    "auftragsnummer": "GBSW00012",
+    "auftragssumme": 319000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2027-03-01T00:00:00",
+    "bauende": "2027-04-30T00:00:00",
+    "bauleiter": "Dieter Schiefer (DSC)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "PR-Infrastruktur GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald Erich",
+          "lastName": "Karlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.karlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PFSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sandra",
+          "lastName": "Pfeifenberger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sandra.pfeifenberger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "RTRR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Robert",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "robert.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "B12F6E59592EB8B2C1258D48003A6F32",
+    "id": "251120-35902-ML-99998:35902",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ON Mattsee",
+    "subject": "ON SBG OÖ. Gem. Mattsee",
+    "kostenstelle": "608/5191.00",
+    "mandant": "GBSW",
+    "mandantLabel": "GB",
+    "auftragsnummer": "GBSW00013",
+    "auftragssumme": 1386000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2027-03-01T00:00:00",
+    "bauende": "2027-06-30T00:00:00",
+    "bauleiter": "Robert Reiter (RTRR)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "PR-Infrastruktur GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald Erich",
+          "lastName": "Karlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.karlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PFSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sandra",
+          "lastName": "Pfeifenberger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sandra.pfeifenberger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "RTRR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Robert",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "robert.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "F89C33C3715DCCC8C1258DCD003D8CC2",
+    "id": "250707-30928-LS-99998:30928",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ARGE ElbB",
+    "subject": "Elbquerung ElbB - Korridor B",
+    "kostenstelle": "160/1263.00",
+    "mandant": "OSUT",
+    "mandantLabel": "ÖSTU-STETTIN",
+    "auftragsnummer": "UT00140",
+    "auftragssumme": 150000000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-12-01T00:00:00",
+    "bauende": "2031-12-11T00:00:00",
+    "bauleiter": "Vladislav Mihaylov (MIVL)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Amprion GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ZMO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Martin",
+          "lastName": "Zmölnig",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "martin.zmoelnig@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "FTAI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Franz",
+          "lastName": "Taibinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "Franz.taibinger@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ZERE",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Reinhard",
+          "lastName": "Zenz",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "reinhard.zenz@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "MIVL",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Vladislav",
+          "lastName": "Mihaylov",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "vladislav.mihaylov@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BOPH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Philipp",
+          "lastName": "Bognar",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "philipp.bognar@oestu-stettin.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "4C72D051BCB0F026C1258DE300377B23",
+    "id": "251104-46485-SA-99998:46485",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "Haus der Physik Innsbruck. Baugrunderkundung",
+    "subject": "Aufschlussbohrung Geothermie für das Haus der Physik in 6020 Innsbruck. Technikerstraße 27",
+    "kostenstelle": "043/6439.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07464",
+    "auftragssumme": 395619.74,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-10-05T00:00:00",
+    "bauende": "2027-02-12T00:00:00",
+    "bauleiter": "Peter Derntl (DEP)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Bundesimmobiliengesellschaft m.b.H.",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HOHO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Horst",
+          "lastName": "Höfer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "horst.hoefer@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ZES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Susanne",
+          "lastName": "Hinterreiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "susanne.hinterreiter@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DEP",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Peter",
+          "lastName": "Derntl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "peter.derntl@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KPA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Katharina",
+          "lastName": "Paulinec",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "katharina.paulinec@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DEP",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Peter",
+          "lastName": "Derntl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "peter.derntl@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DVHR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Heinrich Robert",
+          "lastName": "De Villiers",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "heinrich.devilliers@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "195A3FE804D8DE6EC1258D48003A1BD7",
+    "id": "251120-35695-ML-99998:35695",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ScjON Dorfbeuern. Gem. Dorfbeuern",
+    "subject": "ON SBG OÖ. Gem. Dorfbeuern",
+    "kostenstelle": "608/5189.00",
+    "mandant": "GBSW",
+    "mandantLabel": "GB",
+    "auftragsnummer": "GBSW00011",
+    "auftragssumme": 792000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-10-01T00:00:00",
+    "bauende": "2027-03-12T00:00:00",
+    "bauleiter": "Dieter Schiefer (DSC)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "PR-Infrastruktur GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald Erich",
+          "lastName": "Karlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.karlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PFSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sandra",
+          "lastName": "Pfeifenberger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sandra.pfeifenberger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Dieter",
+          "lastName": "Schiefer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "dieter.schiefer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "RTRR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Robert",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "robert.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "IRRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ralph",
+          "lastName": "Irschik",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ralph.irschik@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "514F2ACFF8787B7CC1258D640032763E",
+    "id": "251024-31556-DB-99998:31556",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "A11 Sanierung Karawankentunnel 1.Röhre Betondecke",
+    "subject": "A11 Karawankentunnel - Sanierung 1 Röhre - Betondecke",
+    "kostenstelle": "030/6412.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07329",
+    "auftragssumme": 3426544.65,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-10-01T00:00:00",
+    "bauende": "2028-10-31T00:00:00",
+    "bauleiter": "Larissa Wallner (LAWA)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "ARGE A11 Sanierung Karawankentunnel",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "JAH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Holger",
+          "lastName": "Jäger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "holger.jaeger@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HUCH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christian",
+          "lastName": "Huber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christian.huber@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "STFM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Michael Kurt",
+          "lastName": "Stefaner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "michael.stefaner@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BEKT",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Katrin",
+          "lastName": "Berger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "katrin.berger@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "LAWA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Larissa",
+          "lastName": "Wallner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "larissa.wallner@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "FRIM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Marcel",
+          "lastName": "Friesenbichler",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "marcel.friesenbichler@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "9D54AB94ACEA3CE0C1258DDA0034623A",
+    "id": "251112-42359-MT-99998:42359",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ARGE Kavernenbau SFH",
+    "subject": "Salzburger Festspielhäuser Kavernenbau",
+    "kostenstelle": "165/1264.00",
+    "mandant": "OSUT",
+    "mandantLabel": "ÖSTU-STETTIN",
+    "auftragsnummer": "UT00141",
+    "auftragssumme": 20972895.042,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-09-01T00:00:00",
+    "bauende": "2029-12-31T00:00:00",
+    "bauleiter": "Georg Hofer (HOF)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "KGF Jäger Bau GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ZMO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Martin",
+          "lastName": "Zmölnig",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "martin.zmoelnig@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "CHST",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christoph",
+          "lastName": "Sturm",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christoph.sturm@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "MERE",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Melissa",
+          "lastName": "Reitbauer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "melissa.reitbauer@oestu-stettin.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HOF",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Georg",
+          "lastName": "Hofer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "georg.hofer@oestu-stettin.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "A5DC790E36700A61C1258D9C00245E94",
+    "id": "260212-27299-SW-99998:27299",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "GCA Muffengruben 110kV Kabelsystem Gänserndorf/Weikendorf",
+    "subject": "GCA Muffengruben 110kV Kabelsystem Gänserndorf/Weikendorf - Erd- und Baumeisterarbeiten",
+    "kostenstelle": "044/6200.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07369",
+    "auftragssumme": 46753.05,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-09-01T00:00:00",
+    "bauende": "2026-09-30T00:00:00",
+    "bauleiter": "Sigrid Bauer (BSI)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "GAS CONNECT AUSTRIA GMBH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald",
+          "lastName": "Dragan",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.dragan@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HUCH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christian",
+          "lastName": "Huber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christian.huber@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "POA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Alexander",
+          "lastName": "Pospichal",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "alexander.pospichal@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "WIST",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Stefanie",
+          "lastName": "Widhalm",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "stefanie.widhalm@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BSI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sigrid",
+          "lastName": "Bauer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sigrid.bauer@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BSI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sigrid",
+          "lastName": "Bauer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sigrid.bauer@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BSI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sigrid",
+          "lastName": "Bauer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sigrid.bauer@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "3B0F2A03FC47957CC1258DCA00358FFA",
+    "id": "260209-51372-MO-99998:51372",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "Neue Heimat Bad Vöslau",
+    "subject": "Krückl. Bad Vöslau. Neue Heimat. Bauteil 3+4. Außenanlagen",
+    "kostenstelle": "521/6640.00",
+    "mandant": "HFBN",
+    "mandantLabel": "Held & Francke",
+    "auftragsnummer": "BN00919",
+    "auftragssumme": 198577.0905,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-08-17T00:00:00",
+    "bauende": "2026-12-18T00:00:00",
+    "bauleiter": "Florian Kuhn (KUFL)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Krückl Baugesellschaft mbH & Co KG",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "WAJ",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Jürgen",
+          "lastName": "Waidbacher",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "juergen.waidbacher@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "REG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "NEC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christian",
+          "lastName": "Neureiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christian.neureiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SMN",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Martin",
+          "lastName": "Schönhofer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "martin.schoenhofer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "WEDM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Martina",
+          "lastName": "Wedl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "martina.wedl@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KUFL",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Florian",
+          "lastName": "Kuhn",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "florian.kuhn@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "UNIR",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Irene",
+          "lastName": "Sommerer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "irene.sommerer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "MOM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Monika",
+          "lastName": "Ohem",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "monika.ohem@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "ADD96D465E844BE4C1258DFB00226609",
+    "id": "260331-52566-SR-99998:52566",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "FT - Out of the Box - 2026",
+    "subject": "Out of the Box. Leonding",
+    "kostenstelle": "010/1322.01",
+    "mandant": "HAFT",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "FT08310",
+    "auftragssumme": 178000,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-08-03T00:00:00",
+    "bauende": "2026-09-30T00:00:00",
+    "bauleiter": "Christoph Liebl (CHLI)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "HABAU\r\nHoch- und Tiefbau GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KAM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Manfred",
+          "lastName": "Karl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "manfred.karl@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Markus",
+          "lastName": "Haider",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "markus.haider@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "CHLI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christoph",
+          "lastName": "Liebl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christoph.liebl@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christoph",
+          "lastName": "Haider",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christoph.haider@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "222E01A577ABA287C1258DE000379D53",
+    "id": "260324-26720-MB-99998:26720",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "ES Mauthausen",
+    "subject": "2025-000562 / ES Mauthausen Bau. Albern 3. 4310 Mauthausen - Außenanlagen - Kostenstelle: 1301-34150. Auftragsnr.: 3600621070 v. 14.04.2026",
+    "kostenstelle": "203/6434.00",
+    "mandant": "HFLI",
+    "mandantLabel": "Held & Francke",
+    "auftragsnummer": "LI08136",
+    "auftragssumme": 467010.58,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-27T00:00:00",
+    "bauende": "2026-09-18T00:00:00",
+    "bauleiter": "Markus Gruber (GUMA)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "SPAR Österreichische Warenhandels-AG",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PAT",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Thomas",
+          "lastName": "Pammer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "thomas.pammer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "REG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SSTH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Thomas",
+          "lastName": "Schornsteiner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "thomas.schornsteiner@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SGI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Stefan",
+          "lastName": "Gierlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "stefan.gierlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HIIG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ingrid",
+          "lastName": "Hintersteininger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ingrid.hintersteininger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "GUMA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Markus",
+          "lastName": "Gruber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gruber.markus@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "FRPA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Patrick",
+          "lastName": "Frühwirth",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "patrick.fruehwirth@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "GUMA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Markus",
+          "lastName": "Gruber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gruber.markus@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "661B2B3154AAE0BCC1258DE2003099F2",
+    "id": "260310-38615-SK-99998:38615",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "FT - ÖBB Södingbachbrücke - 2026",
+    "subject": "Södingbachbrücke. 8561 Söding",
+    "kostenstelle": "010/1319.01",
+    "mandant": "HAFT",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "FT08285",
+    "auftragssumme": 27260,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-27T00:00:00",
+    "bauende": "2026-08-10T00:00:00",
+    "bauleiter": "Christoph Liebl (CHLI)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Porr Bau GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KAM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Manfred",
+          "lastName": "Karl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "manfred.karl@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Markus",
+          "lastName": "Haider",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "markus.haider@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "CHLI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christoph",
+          "lastName": "Liebl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christoph.liebl@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HAC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christoph",
+          "lastName": "Haider",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christoph.haider@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "172F0A985976139CC1258DB20023322B",
+    "id": "250807-39623-VP-99998:39623",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "110kV Jauntalleitung Los1",
+    "subject": "110kV Jauntalleitung Los 1",
+    "kostenstelle": "048/6427.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07392",
+    "auftragssumme": 3981196.08,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-13T00:00:00",
+    "bauende": "2027-06-04T00:00:00",
+    "bauleiter": "Simon Kerschbaumer (KERS)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Cteam Leitungsbau Österreich GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HOHO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Horst",
+          "lastName": "Höfer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "horst.hoefer@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ZES",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Susanne",
+          "lastName": "Hinterreiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "susanne.hinterreiter@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DOA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Andrea",
+          "lastName": "Dominschigg",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "andrea.dominschigg@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "LAJ",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Josef",
+          "lastName": "Lagger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "josef.lagger@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DOA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Andrea",
+          "lastName": "Dominschigg",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "andrea.dominschigg@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KERS",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Simon",
+          "lastName": "Kerschbaumer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "simon.kerschbaumer@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SRTO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Tobias",
+          "lastName": "Steiner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "tobias.steiner@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KALA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Katharina",
+          "lastName": "Lassnig",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "katharina.lassnig@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte schreiben",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ELSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Elena",
+          "lastName": "Schmid",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "elena.schmid@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KALA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Katharina",
+          "lastName": "Lassnig",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "katharina.lassnig@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ELSC",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Elena",
+          "lastName": "Schmid",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "elena.schmid@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "3B9EAC207DD01211C1258DE700338F04",
+    "id": "260217-36178-MB-99998:36178",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "WSG VS Schwanenstadt",
+    "subject": "Schwanenstadt. Zubau und Sanierung Volksschule und Hort - Außengestaltung Busbucht",
+    "kostenstelle": "180/6023.00",
+    "mandant": "HFLI",
+    "mandantLabel": "Held & Francke",
+    "auftragsnummer": "LI08138",
+    "auftragssumme": 256993.3,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-06T00:00:00",
+    "bauende": "2026-09-11T00:00:00",
+    "bauleiter": "Ronald Kothleitner (ROKO)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "WSG Gemeinnützige Wohn- und",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PAT",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Thomas",
+          "lastName": "Pammer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "thomas.pammer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "REG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PMA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Manuel",
+          "lastName": "Pascher",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "manuel.pascher@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "GEGA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Gattermayr",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.gattermayr@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HIIG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ingrid",
+          "lastName": "Hintersteininger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ingrid.hintersteininger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ROKO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ronald",
+          "lastName": "Kothleitner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ronald.kothleitner@h-f.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "GEGA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Gattermayr",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.gattermayr@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "54821AF40A9D4D3DC1258DBD0020FBE0",
+    "id": "250910-38232-BM-99998:38232",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "WIPARK Dachsanierung Parkhaus - Bestellnummer 7460001684 vom 04.03.2026",
+    "subject": "Wipark - 15.. Dachsanierung Parkhaus Viktoriagasse",
+    "kostenstelle": "523/6723.00",
+    "mandant": "HFWI",
+    "mandantLabel": "Held & Francke",
+    "auftragsnummer": "WI00802",
+    "auftragssumme": 350013.01,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-06T00:00:00",
+    "bauende": "2026-09-30T00:00:00",
+    "bauleiter": "Sasa Pasalic (PCSA)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "WIPARK Garagen GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "WAJ",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Jürgen",
+          "lastName": "Waidbacher",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "juergen.waidbacher@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "REG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SASV",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sabine",
+          "lastName": "Svagera",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sabine.svagera@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "LEU",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ulrich",
+          "lastName": "Leitner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ulrich.leitner@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SASV",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sabine",
+          "lastName": "Svagera",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sabine.svagera@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PCSA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sasa",
+          "lastName": "Pasalic",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sasa.pasalic@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "KELJ",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Ljubomir",
+          "lastName": "Kerez",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "ljubomir.kerez@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "AC8B96422259D84AC1258DCC002BA1A7",
+    "id": "260225-57678-MB-99998:57678",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "LIDL Rohrbach",
+    "subject": "LIDL Rohrbach. Zu- und Umbau - Außenanlagearbeiten",
+    "kostenstelle": "203/6421.00",
+    "mandant": "HFLI",
+    "mandantLabel": "Held & Francke",
+    "auftragsnummer": "LI08117",
+    "auftragssumme": 432105.75,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-06T00:00:00",
+    "bauende": "2026-08-31T00:00:00",
+    "bauleiter": "Franz Hetzmannseder (FRAH)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Kneidinger Immo GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "PAT",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Thomas",
+          "lastName": "Pammer",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "thomas.pammer@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "REG",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Gerhard",
+          "lastName": "Reiter",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "gerhard.reiter@h-f.at"
+        }
+      },
+      {
+        "rolle": "Kfm. Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SSTH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Thomas",
+          "lastName": "Schornsteiner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "thomas.schornsteiner@h-f.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "SGI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Stefan",
+          "lastName": "Gierlinger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "stefan.gierlinger@h-f.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BSN",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Sarah-Nina",
+          "lastName": "Bucher",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "sarah.bucher@h-f.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "FRAH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Franz",
+          "lastName": "Hetzmannseder",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "franz.hetzmannseder@h-f.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "TOLI",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Tobias",
+          "lastName": "Lindner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "tobias.lindner@h-f.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "9D8C40B0DB14A696C1258D95002B3454",
+    "id": "250415-49626-DB-99998:49626",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "A10 HMS St.Michael - Betondecke",
+    "subject": "A10 HMS St.Michael - Betondecke",
+    "kostenstelle": "030/6423.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07357",
+    "auftragssumme": 1009162.8,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-01T00:00:00",
+    "bauende": "2028-08-31T00:00:00",
+    "bauleiter": "Larissa Wallner (LAWA)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "Bauunternehmung Granit Ges.m.b.H.",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "JAH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Holger",
+          "lastName": "Jäger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "holger.jaeger@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HUCH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christian",
+          "lastName": "Huber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christian.huber@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "STFM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Michael Kurt",
+          "lastName": "Stefaner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "michael.stefaner@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "BEKT",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Katrin",
+          "lastName": "Berger",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "katrin.berger@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "LAWA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Larissa",
+          "lastName": "Wallner",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "larissa.wallner@habau.at"
+        }
+      },
+      {
+        "rolle": "Techniker/in",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "FRIM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Marcel",
+          "lastName": "Friesenbichler",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "marcel.friesenbichler@habau.at"
+        }
+      },
+      {
+        "rolle": "Projektbeteiligte lesen",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HUO",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Oliver",
+          "lastName": "Hubacek",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "oliver.hubacek@habau.at"
+        }
+      }
+    ]
+  },
+  {
+    "unid": "9DAAE2CED3DFEB51C1258DB8005BCE89",
+    "id": "260312-63694-SW-99998:63694",
+    "primarySource": "PRJ",
+    "baustellenkurzbezeichnung": "OMV GSA Fundamentierung Wärmetauscher + Behälter V-2104",
+    "subject": "OMV GSA Fundamentierung Wärmetauscher + Behälter V-2104 - Erd- und Baumeisterarbeiten",
+    "kostenstelle": "044/2350.00",
+    "mandant": "HATB",
+    "mandantLabel": "HABAU Österreich",
+    "auftragsnummer": "TB07411",
+    "auftragssumme": 8236.83,
+    "baubeginnLabel": "Baubeginn",
+    "baubeginn": "2026-07-01T00:00:00",
+    "bauende": "2026-08-31T00:00:00",
+    "bauleiter": "Manuel Rößl (ROEM)",
+    "accountingCurrency": "EUR",
+    "auftraggeber": "OMV Austria Exploration & Production GmbH",
+    "beteiligte": [
+      {
+        "rolle": "Techn. GBRL",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "DRA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Harald",
+          "lastName": "Dragan",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "harald.dragan@habau.at"
+        }
+      },
+      {
+        "rolle": "Kfm. GBL / Bereichskauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "HUCH",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Christian",
+          "lastName": "Huber",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "christian.huber@habau.at"
+        }
+      },
+      {
+        "rolle": "Oberbau-/Gruppenleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "POA",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Alexander",
+          "lastName": "Pospichal",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "alexander.pospichal@habau.at"
+        }
+      },
+      {
+        "rolle": "Baukauffrau/-mann",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "WIST",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Stefanie",
+          "lastName": "Widhalm",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "stefanie.widhalm@habau.at"
+        }
+      },
+      {
+        "rolle": "Bau-/Projektleitung",
+        "mitarbeiter": {
+          "id": null,
+          "myRef": "ROEM",
+          "unid": null,
+          "fullName_Abbreviated": null,
+          "hgNummer": null,
+          "firstName": "Manuel",
+          "lastName": "Rößl",
+          "company": null,
+          "businessUnit": null,
+          "department": null,
+          "mailAddress": "manuel.roessl@habau.at"
+        }
+      }
+    ]
+  }
+]
